@@ -1,0 +1,375 @@
+tmdb_id,title,original_title,popularity,vote_average,vote_count,release_date,original_language,genre_ids,adult
+299534,Avengers: Endgame,Avengers: Endgame,98.7212,8.2,28768,2019-04-24,en,"[12, 878, 28]",False
+496243,Parasite,기생충,35.6564,8.49,21362,2019-05-30,ko,"[35, 53, 18]",False
+466272,Once Upon a Time... in Hollywood,Once Upon a Time... in Hollywood,34.9897,7.419,15284,2019-07-24,en,"[35, 18, 53]",False
+475557,Joker,Joker,34.4579,8.1,28367,2019-10-01,en,"[80, 53, 18]",False
+429617,Spider-Man: Far From Home,Spider-Man: Far From Home,33.8307,7.392,17646,2019-06-28,en,"[28, 12, 878]",False
+301528,Toy Story 4,Toy Story 4,32.8153,7.465,11007,2019-06-19,en,"[10751, 35, 16, 12]",False
+330457,Frozen II,Frozen II,31.4467,7.224,10482,2019-11-20,en,"[10751, 16, 12, 35, 14]",False
+546554,Knives Out,Knives Out,29.5878,7.844,14526,2019-11-27,en,"[35, 80, 9648]",False
+522627,The Gentlemen,The Gentlemen,27.373,7.657,6900,2019-12-03,en,"[28, 35, 80]",False
+384018,Fast & Furious Presents: Hobbs & Shaw,Fast & Furious Presents: Hobbs & Shaw,27.2211,6.82,7933,2019-07-31,en,"[28, 12, 35]",False
+181812,Star Wars: The Rise of Skywalker,Star Wars: The Rise of Skywalker,26.5276,6.248,11167,2019-12-18,en,"[12, 28, 878]",False
+299537,Captain Marvel,Captain Marvel,25.2315,6.77,17173,2019-03-06,en,"[28, 12, 878]",False
+458156,John Wick: Chapter 3 - Parabellum,John Wick: Chapter 3 - Parabellum,24.6744,7.438,12097,2019-05-15,en,"[28, 53, 80]",False
+331482,Little Women,Little Women,23.5102,7.841,7015,2019-12-25,en,"[18, 10749]",False
+420818,The Lion King,The Lion King,23.3157,7.089,10915,2019-07-12,en,"[12, 18, 10751, 16]",False
+359724,Ford v Ferrari,Ford v Ferrari,23.246,8.008,9318,2019-11-13,en,"[18, 36, 28]",False
+530385,Midsommar,Midsommar,22.4964,7.144,8445,2019-07-03,en,"[27, 18, 9648]",False
+567609,Ready or Not,Ready or Not,21.9974,7.1,5892,2019-08-21,en,"[27, 35]",False
+521777,Good Boys,Good Boys,21.9122,6.833,2074,2019-08-14,en,[35],False
+412117,The Secret Life of Pets 2,The Secret Life of Pets 2,21.8809,7.0,3422,2019-05-24,en,"[16, 35, 10751, 12]",False
+512200,Jumanji: The Next Level,Jumanji: The Next Level,21.6473,6.867,9621,2019-12-04,en,"[12, 35, 14]",False
+320288,Dark Phoenix,Dark Phoenix,21.4064,5.959,7316,2019-06-05,en,"[878, 28, 12]",False
+373571,Godzilla: King of the Monsters,Godzilla: King of the Monsters,21.1784,6.682,6916,2019-05-29,en,"[878, 28]",False
+474350,It Chapter Two,It Chapter Two,21.0554,6.827,9863,2019-09-04,en,"[27, 53, 18]",False
+853033,Adultery Alumni Association 2,불륜 동창회 2,19.897,4.7,41,2019-02-18,ko,"[18, 10749]",False
+399579,Alita: Battle Angel,Alita: Battle Angel,19.541,7.278,10405,2019-01-31,en,"[28, 878, 12]",False
+530915,1917,1917,19.0714,7.983,13929,2019-12-25,en,"[10752, 18, 36]",False
+615453,Ne Zha,哪吒之魔童降世,18.8279,7.912,965,2019-07-26,zh,"[16, 14, 12]",False
+290859,Terminator: Dark Fate,Terminator: Dark Fate,18.6858,6.42,5868,2019-10-23,en,"[878, 28, 12, 53]",False
+166428,How to Train Your Dragon: The Hidden World,How to Train Your Dragon: The Hidden World,18.6215,7.751,7297,2019-01-03,en,"[16, 10751, 12]",False
+423204,Angel Has Fallen,Angel Has Fallen,17.9984,6.61,3983,2019-08-21,en,"[28, 53]",False
+420817,Aladdin,Aladdin,17.9908,7.077,10820,2019-05-22,en,"[12, 14, 10749, 10751]",False
+431693,Spies in Disguise,Spies in Disguise,17.9791,7.544,3053,2019-12-04,en,"[16, 28, 12, 35, 10751]",False
+420809,Maleficent: Mistress of Evil,Maleficent: Mistress of Evil,17.8955,7.292,6614,2019-10-16,en,"[10751, 14, 12]",False
+398978,The Irishman,The Irishman,17.7403,7.569,7735,2019-11-01,en,"[80, 18, 36]",False
+531428,Portrait of a Lady on Fire,Portrait de la jeune fille en feu,16.4322,8.09,3053,2019-09-06,fr,"[18, 10749]",False
+280217,The Lego Movie 2: The Second Part,The Lego Movie 2: The Second Part,16.3797,6.645,2521,2019-02-06,en,"[28, 12, 16, 35, 10751]",False
+287947,Shazam!,Shazam!,16.0349,6.968,10460,2019-03-29,en,"[28, 35, 14]",False
+417384,Scary Stories to Tell in the Dark,Scary Stories to Tell in the Dark,15.909,6.491,2932,2019-08-08,en,"[27, 9648]",False
+522162,Midway,Midway,13.3559,7.099,2812,2019-11-06,en,"[10752, 36, 18, 28]",False
+515001,Jojo Rabbit,Jojo Rabbit,15.8155,7.973,10707,2019-10-18,en,"[35, 10752, 18]",False
+503919,The Lighthouse,The Lighthouse,15.4419,7.463,5796,2019-10-18,en,"[18, 14, 53]",False
+537915,After,After,15.0762,7.104,8571,2019-04-11,en,"[18, 10749]",False
+581528,"The Gangster, the Cop, the Devil",악인전,15.051,7.881,1580,2019-05-15,ko,"[28, 80, 53]",False
+552178,Dark Waters,Dark Waters,15.0288,7.528,2620,2019-11-22,en,"[18, 53]",False
+479455,Men in Black: International,Men in Black: International,14.9915,5.891,5520,2019-06-12,en,"[35, 878, 28, 12]",False
+438650,Cold Pursuit,Cold Pursuit,14.8928,5.878,2850,2019-02-07,en,"[80, 28, 18]",False
+522938,Rambo: Last Blood,Rambo: Last Blood,14.8875,6.537,4345,2019-09-18,en,"[28, 53, 18]",False
+453405,Gemini Man,Gemini Man,14.8233,6.255,5584,2019-10-02,en,"[878, 28, 12, 53, 18]",False
+447404,Pokémon Detective Pikachu,Pokémon Detective Pikachu,14.6821,6.896,7525,2019-05-03,en,"[28, 12, 14]",False
+484641,Anna,Anna,14.3758,6.719,3100,2019-06-19,en,"[28, 12, 53]",False
+501170,Doctor Sleep,Doctor Sleep,14.3197,7.148,5063,2019-10-30,en,"[27, 14]",False
+450465,Glass,Glass,14.1025,6.665,9282,2019-01-16,en,"[53, 18, 878]",False
+499701,Dora and the Lost City of Gold,Dora and the Lost City of Gold,13.9176,6.615,1868,2019-08-08,en,"[10751, 35, 12]",False
+454640,The Angry Birds Movie 2,The Angry Birds Movie 2,13.7933,7.052,1959,2019-08-02,en,"[16, 12, 35, 10751, 28]",False
+458723,Us,Us,13.7476,6.935,8307,2019-03-14,en,"[27, 9648]",False
+481084,The Addams Family,The Addams Family,13.6835,6.601,2542,2019-10-10,en,"[10751, 16, 35, 14]",False
+473033,Uncut Gems,Uncut Gems,13.6811,7.174,5586,2019-12-13,en,"[18, 53, 80]",False
+157433,Pet Sematary,Pet Sematary,13.6381,5.736,3509,2019-04-04,en,[27],False
+458897,Charlie's Angels,Charlie's Angels,13.599,6.4,3210,2019-11-14,en,"[28, 12, 35]",False
+511987,Crawl,Crawl,13.2823,6.336,3470,2019-07-10,en,"[27, 53]",False
+449562,The Hustle,The Hustle,13.2557,6.19,2754,2019-05-09,en,"[35, 80]",False
+509967,6 Underground,6 Underground,12.9522,6.328,5306,2019-12-10,en,"[28, 35, 53]",False
+531309,Brightburn,Brightburn,12.819,6.18,3615,2019-05-09,en,"[27, 878, 18]",False
+559969,El Camino: A Breaking Bad Movie,El Camino: A Breaking Bad Movie,12.8086,7.054,5876,2019-10-11,en,"[80, 18, 53]",False
+338967,Zombieland: Double Tap,Zombieland: Double Tap,12.7775,6.887,6440,2019-10-09,en,"[27, 35]",False
+400157,Wonder Park,Wonder Park,12.7549,6.593,785,2019-03-13,en,"[35, 16, 12, 10751, 14]",False
+465086,The Grudge,The Grudge,12.6135,5.404,1345,2019-12-31,en,"[27, 9648]",False
+480414,The Curse of La Llorona,The Curse of La Llorona,12.4158,5.6,2736,2019-04-17,en,[27],False
+870270,My Wife's Sister 3,내 아내의 언니3,12.1578,3.5,2,2019-08-08,ko,"[18, 10749]",False
+519465,Queen of Hearts,Dronningen,12.0509,6.9,395,2019-03-27,da,[18],False
+521029,Annabelle Comes Home,Annabelle Comes Home,11.9165,6.403,3929,2019-06-26,en,[27],False
+522681,Escape Room,Escape Room,11.8436,6.544,5173,2019-01-03,en,"[27, 9648, 53]",False
+619264,The Platform,El hoyo,11.7938,6.965,8025,2019-11-08,es,"[18, 878, 53]",False
+492188,Marriage Story,Marriage Story,11.68,7.733,7567,2019-09-28,en,[18],False
+522212,Just Mercy,Just Mercy,11.6584,7.842,2550,2019-12-25,en,"[18, 80, 36]",False
+514999,Murder Mystery,Murder Mystery,11.5032,6.25,4916,2019-05-25,en,"[35, 9648, 80]",False
+527641,Five Feet Apart,Five Feet Apart,11.4669,8.213,5991,2019-03-14,en,"[10749, 18]",False
+431580,Abominable,Abominable,11.363,7.5,2230,2019-09-19,en,"[10751, 16, 12, 35, 14]",False
+292011,Richard Jewell,Richard Jewell,11.041,7.415,2808,2019-12-13,en,"[18, 36, 80]",False
+568160,Weathering with You,天気の子,10.991,7.974,2719,2019-07-19,ja,"[16, 18, 14, 10749]",False
+535581,The Dead Don't Die,The Dead Don't Die,10.9125,5.438,2940,2019-05-15,en,"[35, 18, 27]",False
+508965,Klaus,Klaus,10.8487,8.216,4837,2019-11-08,en,"[16, 10751, 35]",False
+512895,Lady and the Tramp,Lady and the Tramp,10.7637,7.2,1662,2019-11-12,en,"[10751, 10749, 35]",False
+533642,Child's Play,Child's Play,10.7337,5.961,2100,2019-06-19,en,[27],False
+646315,The Legendary Lighter,전설의 라이타,10.6598,6.5,6,2019-10-29,ko,[28],False
+501907,A Beautiful Day in the Neighborhood,A Beautiful Day in the Neighborhood,10.6556,6.961,1810,2019-09-07,en,"[36, 10751, 18]",False
+522518,A Dog's Journey,A Dog's Journey,10.5385,8.047,1654,2019-05-03,en,"[10751, 12, 18]",False
+456740,Hellboy,Hellboy,10.407,5.577,3808,2019-04-10,en,"[14, 27, 28, 12]",False
+620249,The Legend of Hei,罗小黑战记,10.3481,8.402,559,2019-08-27,zh,"[16, 14, 28, 12]",False
+535292,21 Bridges,21 Bridges,10.3379,6.794,2235,2019-10-24,en,"[80, 28, 18]",False
+483906,Polar,Polar,10.3137,6.408,2589,2019-01-25,en,"[28, 80, 18]",False
+399361,Triple Frontier,Triple Frontier,10.2158,6.335,3651,2019-03-06,en,"[28, 53, 80, 12]",False
+459992,Long Shot,Long Shot,10.1709,6.703,2970,2019-05-02,en,"[35, 10749]",False
+506574,Descendants 3,Descendants 3,10.1663,7.678,1664,2019-08-02,en,"[10751, 10770, 12, 14]",False
+441282,Night Hunter,Night Hunter,10.0421,6.568,1110,2019-08-08,en,"[18, 53]",False
+487297,What Men Want,What Men Want,10.0311,6.193,1615,2019-02-08,en,"[35, 10749]",False
+525661,Bombshell,Bombshell,10.0018,6.766,3278,2019-12-13,en,[18],False
+554241,Playing with Fire,Playing with Fire,9.9615,6.569,771,2019-11-08,en,"[10751, 35]",False
+599975,Countdown,Countdown,9.7499,6.21,2372,2019-10-24,en,"[27, 53]",False
+440472,The Upside,The Upside,9.6881,7.116,1436,2019-01-10,en,"[35, 18]",False
+576004,Porno,Porno,9.6413,5.986,433,2019-06-28,en,"[35, 27]",False
+329996,Dumbo,Dumbo,9.4412,6.583,4577,2019-03-27,en,"[10751, 14, 12]",False
+524251,I See You,I See You,9.432,6.97,1719,2019-09-11,en,"[27, 53, 9648]",False
+508763,A Dog's Way Home,A Dog's Way Home,9.3976,7.389,1200,2019-01-10,en,"[18, 12, 10751]",False
+512196,Happy Death Day 2U,Happy Death Day 2U,9.397,6.318,3738,2019-02-13,en,"[35, 27, 878]",False
+522924,The Art of Racing in the Rain,The Art of Racing in the Rain,9.3255,8.2,1734,2019-08-08,en,"[18, 10749]",False
+592350,My Hero Academia: Heroes Rising,僕のヒーローアカデミア THE MOVIE ヒーローズ：ライジング,9.2663,8.13,1316,2019-12-20,ja,"[16, 28, 14, 12]",False
+472674,The Goldfinch,The Goldfinch,9.262,7.1,960,2019-09-12,en,[18],False
+422803,A Shaun the Sheep Movie: Farmageddon,A Shaun the Sheep Movie: Farmageddon,9.2163,6.9,613,2019-09-26,en,"[10751, 35, 12, 16, 878]",False
+587424,Infection,Infección,9.1434,6.731,199,2019-08-11,es,"[27, 53]",False
+458253,Missing Link,Missing Link,9.1186,6.9,961,2019-04-04,en,"[10751, 16, 35, 12, 28]",False
+466081,The Informer,The Informer,9.0194,6.537,984,2019-08-30,en,"[18, 80, 53]",False
+578189,Black and Blue,Black and Blue,8.9993,6.773,1002,2019-10-25,en,"[28, 53, 80]",False
+504608,Rocketman,Rocketman,8.9037,7.311,5087,2019-05-17,en,"[10402, 18]",False
+505600,Booksmart,Booksmart,8.8847,6.994,2925,2019-05-24,en,[35],False
+517164,Mouthpiece,Mouthpiece,8.8584,5.231,13,2019-04-04,en,[18],False
+527261,The Silence,The Silence,8.8496,6.026,1738,2019-05-16,en,"[27, 18, 53, 14]",False
+428045,Iron Mask,Тайна печати Дракона,8.7844,6.061,571,2019-08-16,ru,"[28, 12, 10751, 14]",False
+534490,Avengement,Avengement,8.746,6.836,649,2019-05-24,en,"[80, 28, 53]",False
+860340,My Girlfriend's Mother 3,여친 엄마 3,8.5837,5.0,4,2019-03-22,ko,"[10749, 18]",False
+859882,NUREOCHITA DOJO,NUREOCHITA DOJO,8.5219,0.0,0,2019-01-31,ja,[],False
+458305,Vivarium,Vivarium,8.5099,6.077,2757,2019-09-07,en,"[878, 9648, 27]",False
+540901,Hustlers,Hustlers,8.4675,6.461,3144,2019-09-12,en,"[18, 35, 80]",False
+549053,Last Christmas,Last Christmas,8.4343,7.186,2687,2019-11-07,en,"[35, 18, 10749]",False
+452832,Serenity,Serenity,8.3369,5.468,1661,2019-01-24,en,"[53, 9648, 18]",False
+419704,Ad Astra,Ad Astra,8.3268,6.137,7439,2019-09-17,en,"[878, 18]",False
+567646,Extreme Job,극한직업,8.2899,7.176,370,2019-01-23,ko,"[28, 35, 80]",False
+517909,The Laundromat,The Laundromat,8.2827,6.018,1339,2019-09-27,en,"[80, 18, 35]",False
+502416,Ma,Ma,8.2425,5.816,2508,2019-05-29,en,"[27, 53]",False
+487680,The Kitchen,The Kitchen,8.216,6.1,746,2019-08-08,en,"[28, 80, 18]",False
+454294,The Kid Who Would Be King,The Kid Who Would Be King,8.1979,6.194,867,2019-01-16,en,"[28, 12, 14, 10751]",False
+438674,Dragged Across Concrete,Dragged Across Concrete,8.0635,6.602,1171,2019-02-21,en,"[80, 28, 53]",False
+535544,Downton Abbey,Downton Abbey,8.0352,7.16,1294,2019-09-12,en,"[18, 10749, 36]",False
+638220,The Elfkins: Baking a Difference,Die Heinzels - Rückkehr der Heinzelmännchen,8.0245,6.6,51,2019-10-08,de,"[10751, 16, 35, 14]",False
+515195,Yesterday,Yesterday,8.0034,6.683,4367,2019-06-26,en,"[35, 14, 10402, 10749]",False
+696026,Nice Sister-In-Law,착한처제 2019,7.9578,8.0,2,2019-06-05,ko,"[18, 10749]",False
+532671,The Prodigy,The Prodigy,7.9529,6.158,1102,2019-02-06,en,"[27, 53]",False
+523172,Late Night,Late Night,7.9421,6.388,901,2019-01-25,en,"[35, 18]",False
+457799,"Extremely Wicked, Shockingly Evil and Vile","Extremely Wicked, Shockingly Evil and Vile",7.9297,7.001,3611,2019-05-02,en,"[18, 80]",False
+505948,I Am Mother,I Am Mother,7.8547,6.717,2943,2019-06-07,en,"[878, 53]",False
+575824,Men of Hard Skin,Hombres de piel dura,7.8453,6.0,44,2019-06-20,es,[18],False
+541572,The Elephant Queen,The Elephant Queen,7.8326,7.277,94,2019-10-18,en,"[99, 10751]",False
+504949,The King,The King,7.8149,7.155,3675,2019-10-11,en,"[18, 36, 10752]",False
+471506,Greta,Greta,7.7924,6.552,1490,2019-02-28,en,"[9648, 53, 18]",False
+524247,The Intruder,The Intruder,7.7276,6.0,637,2019-05-03,en,[53],False
+638507,How to Train Your Dragon: Homecoming,How to Train Your Dragon: Homecoming,7.7151,8.032,1142,2019-12-03,en,"[16, 14, 12, 10751]",False
+500682,The Highwaymen,The Highwaymen,7.6911,6.774,2304,2019-03-15,en,"[80, 18, 53]",False
+491317,A Translator,Un traductor,7.5801,6.8,53,2019-04-04,es,[18],False
+393624,Official Secrets,Official Secrets,7.5662,7.223,1155,2019-08-30,en,"[53, 36, 18]",False
+621757,Dads,Dads,7.5605,6.908,38,2019-09-06,en,[99],False
+568091,Fractured,Fractured,7.5549,6.768,3011,2019-09-22,en,"[53, 18]",False
+454458,UglyDolls,UglyDolls,7.529,6.614,484,2019-05-01,en,"[16, 10402, 10751, 35]",False
+487616,Curiosa,Curiosa,7.489,5.8,254,2019-04-03,fr,"[18, 36]",False
+511322,The Good Liar,The Good Liar,7.4886,6.676,1306,2019-11-08,en,[80],False
+524348,The Report,The Report,7.4744,7.03,1197,2019-09-12,en,[18],False
+537061,Steven Universe: The Movie,Steven Universe: The Movie,7.4658,8.204,884,2019-10-07,en,"[16, 10751, 12, 14, 18, 10770]",False
+433502,The Aftermath,The Aftermath,7.442,6.436,740,2019-03-01,en,"[10752, 18, 10749]",False
+484468,The Wolf's Call,Le Chant du loup,7.4406,7.517,2203,2019-02-20,fr,"[53, 28, 12]",False
+551332,The Two Popes,The Two Popes,7.4048,7.47,3230,2019-11-27,en,"[18, 36]",False
+533444,Waves,Waves,7.4017,7.366,841,2019-11-15,en,"[10749, 18]",False
+531306,Rim of the World,Rim of the World,7.3997,5.977,1067,2019-05-24,en,"[878, 12, 35, 28]",False
+638134,Pets United,Pets United,7.3884,5.9,230,2019-11-08,en,"[16, 10751, 12, 35]",False
+477018,The Translators,Les Traducteurs,7.3432,6.401,566,2019-12-20,fr,"[9648, 53]",False
+587158,Stepdaddy,Stepdaddy,7.3065,0.0,0,2019-03-09,en,[35],False
+509730,The Queen's Corgi,The Queen's Corgi,7.2567,5.9,456,2019-02-13,en,"[10751, 16, 35]",False
+523139,In the Tall Grass,In the Tall Grass,7.2168,5.552,2469,2019-09-20,en,[27],False
+556901,Teen Titans Go! vs. Teen Titans,Teen Titans Go! vs. Teen Titans,7.189,7.501,545,2019-07-21,en,"[28, 16, 35, 10751, 14, 878]",False
+571891,Pokémon the Movie: Mewtwo Strikes Back - Evolution,ミュウツーの逆襲 EVOLUTION,7.1543,6.74,580,2019-07-12,ja,"[16, 12, 14, 28, 10751]",False
+467956,The Professor,The Professor,7.1168,6.82,1292,2019-05-10,en,"[35, 18]",False
+637920,Miracle in Cell No. 7,7. Koğuştaki Mucize,7.1123,8.252,4599,2019-10-10,tr,[18],False
+611914,The Courier,The Courier,7.0869,6.0,584,2019-11-22,en,"[28, 53, 12, 80]",False
+463257,The Peanut Butter Falcon,The Peanut Butter Falcon,7.0386,7.388,1672,2019-08-09,en,"[12, 35, 18]",False
+416153,Arctic Dogs,Arctic Dogs,7.0053,5.983,145,2019-11-01,en,"[16, 12, 35]",False
+366668,Playmobil: The Movie,Playmobil: The Movie,6.983,5.741,321,2019-06-10,en,"[10751, 16, 35, 12, 14]",False
+429471,Captive State,Captive State,6.9604,5.666,1307,2019-03-15,en,"[878, 53, 12]",False
+461130,Code 8,Code 8,6.9462,6.261,2249,2019-12-06,en,"[878, 28, 80]",False
+491480,The Boy Who Harnessed the Wind,The Boy Who Harnessed the Wind,6.9178,7.887,1923,2019-02-14,en,"[18, 36]",False
+514921,The Aeronauts,The Aeronauts,6.9079,6.807,1228,2019-11-04,en,"[12, 18, 10749]",False
+535167,The Wandering Earth,流浪地球,6.8946,6.634,1212,2019-02-05,zh,"[878, 28, 18]",False
+537739,Can You Keep a Secret?,Can You Keep a Secret?,6.8683,6.348,984,2019-09-13,en,"[10749, 35]",False
+570480,Trouble,Trouble,6.8168,6.6,251,2019-08-08,en,"[16, 12, 10751, 35]",False
+657654,Senior Couple and Exchange Sex,선배부부와 교환섹스,6.7901,6.1,8,2019-12-23,ko,[10749],False
+534259,Blinded by the Light,Blinded by the Light,6.7536,6.9,624,2019-08-09,en,"[18, 35]",False
+486589,Red Shoes and the Seven Dwarfs,레드슈즈,6.7232,7.677,1150,2019-07-25,ko,"[16, 14, 10751, 35, 10749, 12]",False
+606856,Togo,Togo,6.6718,8.14,2366,2019-12-20,en,"[12, 36, 18]",False
+519010,Pain and Glory,Dolor y gloria,6.6653,7.371,1951,2019-03-22,es,[18],False
+595975,La Belle Époque,La Belle Époque,6.6479,7.362,1087,2019-11-06,fr,"[35, 18]",False
+586863,Les Misérables,Les Misérables,6.6139,7.563,1630,2019-11-14,fr,"[80, 18, 53]",False
+441183,Light of My Life,Light of My Life,6.5806,6.457,605,2019-08-09,en,"[878, 18]",False
+480105,47 Meters Down: Uncaged,47 Meters Down: Uncaged,6.5696,5.721,1565,2019-08-15,en,"[27, 53]",False
+449563,Isn't It Romantic,Isn't It Romantic,6.5636,6.196,3626,2019-02-13,en,"[35, 14, 10749]",False
+625450,Tall Girl,Tall Girl,6.5546,6.276,1977,2019-09-13,en,"[35, 18, 10749]",False
+565310,The Farewell,The Farewell,6.5434,7.412,1588,2019-07-12,en,"[35, 18]",False
+581997,Batman vs Teenage Mutant Ninja Turtles,Batman vs Teenage Mutant Ninja Turtles,6.4756,7.175,571,2019-03-31,en,"[16, 878, 12, 80, 35, 28]",False
+585759,The Coldest Game,Ukryta gra,6.4243,6.2,337,2019-11-08,pl,"[18, 53]",False
+505707,Waiting for the Barbarians,Waiting for the Barbarians,6.4187,5.9,424,2019-09-06,en,"[18, 36]",False
+449985,Triple Threat,Triple Threat,6.3724,6.402,661,2019-03-19,en,"[53, 28]",False
+405177,"Where'd You Go, Bernadette","Where'd You Go, Bernadette",6.3669,6.557,742,2019-08-16,en,"[35, 18]",False
+579245,The Specials,Hors Normes,6.3267,7.766,1004,2019-10-23,fr,"[35, 18]",False
+449459,The Vanishing,The Vanishing,6.3267,5.787,803,2019-01-04,en,"[53, 9648]",False
+529983,The Poison Rose,The Poison Rose,6.3153,4.726,380,2019-05-23,en,"[53, 80]",False
+520900,The Personal History of David Copperfield,The Personal History of David Copperfield,6.3142,6.401,552,2019-11-07,en,[35],False
+530382,In the Shadow of the Moon,In the Shadow of the Moon,6.2731,6.176,1652,2019-09-27,en,"[878, 53]",False
+445629,Fighting with My Family,Fighting with My Family,6.2624,6.838,1933,2019-02-14,en,[35],False
+524659,Crown Vic,Crown Vic,6.251,6.186,227,2019-11-01,en,"[80, 18, 28]",False
+504562,Motherless Brooklyn,Motherless Brooklyn,6.2489,6.684,1653,2019-10-31,en,"[18, 53]",False
+487670,The Death of Superman,The Death of Superman,6.2447,7.447,649,2019-01-13,en,"[878, 16, 28, 18, 12]",False
+442065,The Last Full Measure,The Last Full Measure,6.6094,7.3,516,2019-10-19,en,"[18, 28, 10752]",False
+508664,Danger Close: The Battle of Long Tan,Danger Close: The Battle of Long Tan,6.1528,6.811,363,2019-08-08,en,"[10752, 18, 36]",False
+440918,Teen Spirit,Teen Spirit,6.1414,6.042,370,2019-04-12,en,"[10402, 18]",False
+390634,Fate/stay night: Heaven's Feel II. Lost Butterfly,劇場版「Fate/stay night [Heaven’s Feel]」Ⅱ.lost butterfly,6.1363,7.069,276,2019-01-12,ja,"[16, 28, 14, 18, 10749]",False
+570661,The Collini Case,Der Fall Collini,6.1275,7.4,447,2019-04-18,de,"[18, 53]",False
+631143,QT8: The First Eight,QT8: The First Eight,6.119,7.237,192,2019-10-21,en,[99],False
+399121,An Officer and a Spy,J'accuse,6.1168,7.051,1626,2019-09-30,fr,"[36, 18, 53]",False
+551808,Black Christmas,Black Christmas,6.1086,4.54,620,2019-12-11,en,"[27, 9648]",False
+527776,Overcomer,Overcomer,6.0916,7.695,310,2019-08-22,en,[18],False
+582913,The Room,The Room,6.0879,6.411,1073,2019-09-12,en,"[27, 18, 9648, 878]",False
+411728,The Professor and the Madman,The Professor and the Madman,6.0809,7.115,1318,2019-03-07,en,"[36, 18, 9648, 53]",False
+591278,Game of Thrones: The Last Watch,Game of Thrones: The Last Watch,6.0652,7.031,356,2019-05-26,en,[99],False
+486131,Shaft,Shaft,6.0588,6.526,1926,2019-06-14,en,"[28, 80, 35, 9648]",False
+441384,The Beach Bum,The Beach Bum,6.0465,5.659,582,2019-03-21,en,"[35, 18]",False
+543540,The Perfect Date,The Perfect Date,6.0335,6.427,3353,2019-04-12,en,"[10749, 35]",False
+583903,Our Friend,Our Friend,6.0277,7.181,373,2019-09-04,en,"[18, 10749]",False
+500916,Primal,Primal,6.0226,5.592,445,2019-12-27,en,"[28, 12, 53]",False
+480042,Escape Plan: The Extractors,Escape Plan: The Extractors,6.0115,5.447,974,2019-06-20,en,"[28, 53, 80]",False
+620725,Jexi,Jexi,6.0026,6.75,1325,2019-10-10,en,[35],False
+580600,Astro Kid,"Terra Willy, planète inconnue",5.992,7.2,227,2019-04-03,fr,"[16, 35, 12, 10751]",False
+517116,Haunt,Haunt,5.9693,6.667,1421,2019-09-13,en,"[27, 53]",False
+581387,Ashfall,백두산,5.9108,6.9,654,2019-12-19,ko,"[28, 12, 53]",False
+615774,Scooby-Doo! Return to Zombie Island,Scooby-Doo! Return to Zombie Island,5.9011,6.98,972,2019-09-03,en,"[14, 16, 10751, 12, 35, 9648, 27]",False
+1769994,Cuko,Cuko,5.8735,0.0,0,2019-10-02,es,"[10751, 16]",False
+487672,Reign of the Supermen,Reign of the Supermen,5.8544,6.996,715,2019-01-13,en,"[878, 16, 28, 14, 18, 12]",False
+403300,A Hidden Life,A Hidden Life,5.8415,7.171,813,2019-08-27,en,"[36, 18, 10752]",False
+525657,Daughter of the Wolf,Daughter of the Wolf,5.8184,5.542,347,2019-06-14,en,"[28, 53]",False
+528888,Dolemite Is My Name,Dolemite Is My Name,5.8036,6.963,1334,2019-10-04,en,"[18, 35, 36]",False
+513045,Stuber,Stuber,5.7972,6.593,1453,2019-07-11,en,"[28, 35]",False
+512263,Honey Boy,Honey Boy,5.7897,7.027,752,2019-11-07,en,[18],False
+500852,Miss Bala,Miss Bala,5.7874,6.347,600,2019-01-25,en,[28],False
+501395,True History of the Kelly Gang,True History of the Kelly Gang,5.7855,5.888,366,2019-11-23,en,"[80, 18, 37, 53]",False
+346709,Line of Duty,Line of Duty,5.7834,5.874,372,2019-12-25,en,"[53, 80, 28]",False
+513576,Always Be My Maybe,Always Be My Maybe,5.7808,6.64,1437,2019-05-31,en,"[10749, 35]",False
+440762,Jay and Silent Bob Reboot,Jay and Silent Bob Reboot,5.7676,5.7,628,2019-10-15,en,"[35, 28, 12]",False
+469274,City Hunter,Nicky Larson et le parfum de Cupidon,5.7652,6.474,851,2019-02-06,fr,"[28, 35, 12]",False
+489243,The Hummingbird Project,The Hummingbird Project,5.7619,6.163,424,2019-03-15,en,"[53, 18]",False
+614587,Lupin III: The First,ルパン三世 THE FIRST,5.7558,7.309,324,2019-12-06,ja,"[12, 16, 35, 80, 9648]",False
+570131,Love at Second Sight,Mon Inconnue,5.7543,7.044,884,2019-01-18,fr,"[35, 10749, 14]",False
+604605,Hello World,HELLO WORLD,5.7372,7.314,420,2019-09-20,ja,"[16, 10749, 878, 18]",False
+565348,Adopt a Highway,Adopt a Highway,5.7176,6.7,148,2019-11-01,en,[18],False
+537059,Justice League vs. the Fatal Five,Justice League vs. the Fatal Five,5.7171,6.7,393,2019-03-29,en,"[16, 28, 878, 14]",False
+484437,The Hole in the Ground,The Hole in the Ground,5.7109,5.672,778,2019-03-01,en,[27],False
+658436,Fate/kaleid liner Prisma☆Illya: Prisma☆Phantasm,Fate/kaleid liner プリズマ☆イリヤ プリズマ☆ファンタズム,5.6976,6.9,8,2019-06-14,ja,"[35, 16, 14]",False
+522039,The Last Black Man in San Francisco,The Last Black Man in San Francisco,5.6946,6.979,375,2019-06-07,en,[18],False
+537056,Batman: Hush,Batman: Hush,5.6616,7.153,989,2019-07-19,en,"[28, 16, 80, 9648]",False
+617768,The Song of Names,The Song of Names,5.6609,6.687,174,2019-12-25,en,"[18, 10402]",False
+509874,Lying and Stealing,Lying and Stealing,5.5721,5.849,382,2019-07-12,en,"[80, 35, 18]",False
+522887,Manou the Swift,Manou the Swift,5.5606,6.4,81,2019-01-25,en,"[16, 12, 10751, 35]",False
+575479,An Easy Girl,Une fille facile,5.5309,5.532,380,2019-08-28,fr,"[35, 18]",False
+505436,Serial (Bad) Weddings 2,Qu'est-ce qu'on a encore fait au Bon Dieu ?,5.503,5.895,1330,2019-01-30,fr,[35],False
+619278,Inside Man: Most Wanted,Inside Man: Most Wanted,5.4882,6.301,405,2019-09-24,en,"[28, 80, 53]",False
+491283,Judy,Judy,5.4864,6.671,1285,2019-09-27,en,"[18, 36, 10402]",False
+727502,High & Low The Worst,HiGH&LOW THE WORST,5.4861,7.5,20,2019-10-04,ja,[28],False
+539651,Don't Let Go,Don't Let Go,5.4694,6.9,480,2019-08-30,en,"[27, 9648, 878, 53]",False
+503125,Little Monsters,Little Monsters,5.4541,6.497,769,2019-08-29,en,"[27, 35]",False
+515248,Someone Great,Someone Great,5.4419,6.368,1209,2019-04-19,en,"[35, 10749]",False
+575813,Better Days,少年的你,5.3949,8.125,583,2019-10-25,zh,"[18, 80, 10749]",False
+413518,Pinocchio,Pinocchio,5.3785,6.561,1595,2019-12-19,it,"[18, 10751, 14]",False
+554596,"No manches, Frida 2: paraíso destruido","No manches, Frida 2: paraíso destruido",5.3748,7.922,967,2019-03-15,es,[35],False
+575299,Fidelity,Верность,5.3742,6.657,335,2019-10-31,ru,[18],False
+505706,The Golden Glove,Der Goldene Handschuh,5.3549,6.935,673,2019-02-21,de,"[80, 53, 27, 35]",False
+468224,Tolkien,Tolkien,5.3403,6.912,1585,2019-05-03,en,"[10752, 18, 10749]",False
+521844,The Wedding Year,The Wedding Year,5.3387,5.9,127,2019-09-20,en,[35],False
+569485,Skin,Skin,5.3346,6.637,146,2019-02-08,en,[18],False
+295151,Let It Snow,Let It Snow,5.3213,6.1,1231,2019-11-08,en,"[10749, 35]",False
+515741,Angel of Mine,Angel of Mine,5.3188,6.179,316,2019-08-15,en,"[18, 53, 9648]",False
+595985,Cold Blood,Cold Blood,5.2955,5.272,434,2019-05-15,en,"[53, 28]",False
+542417,Skin,Skin,5.2918,6.892,489,2019-07-26,en,"[18, 80, 10749]",False
+475888,Tell It to the Bees,Tell It to the Bees,5.2757,7.492,479,2019-05-03,en,"[10749, 18]",False
+340104,Lucy in the Sky,Lucy in the Sky,5.2754,4.964,239,2019-09-20,en,"[18, 53, 10749]",False
+421473,Above Suspicion,Above Suspicion,5.2696,5.93,321,2019-06-20,en,"[53, 80, 28]",False
+576712,Everybody’s Everything,Everybody’s Everything,5.2614,8.432,311,2019-11-12,en,[99],False
+574207,The Operative,The Operative,5.26,5.8,249,2019-07-24,en,"[18, 53]",False
+489245,The Kill Team,The Kill Team,5.2462,6.462,437,2019-10-17,en,"[10752, 28, 18]",False
+481880,Trial by Fire,Trial by Fire,5.237,6.973,281,2019-05-17,en,"[18, 80]",False
+538225,Deadwood: The Movie,Deadwood: The Movie,5.2057,6.733,473,2019-05-31,en,"[37, 18, 10770]",False
+584962,Between Two Ferns: The Movie,Between Two Ferns: The Movie,5.1918,5.92,968,2019-09-20,en,[35],False
+536869,Cats,Cats,5.1883,4.083,1061,2019-12-19,en,"[14, 35, 18]",False
+571055,Down,Down,5.1802,6.816,256,2019-02-01,en,"[27, 53, 10770]",False
+508791,The Sun Is Also a Star,The Sun Is Also a Star,5.0261,6.945,638,2019-05-16,en,"[10749, 18]",False
+472815,Buddy Games,Buddy Games,5.107,5.206,250,2019-11-18,en,[35],False
+656968,FX's A Christmas Carol,FX's A Christmas Carol,5.1068,7.2,221,2019-12-19,en,"[18, 14]",False
+527385,After the Wedding,After the Wedding,5.104,6.377,261,2019-08-09,en,[18],False
+548544,Invisible Life,A Vida Invisível,5.099,7.759,351,2019-08-30,pt,[18],False
+582570,Sextuplets,Sextuplets,5.0942,6.189,883,2019-08-16,en,[35],False
+553839,Saga of Tanya the Evil: The Movie,劇場版 幼女戦記,5.0749,8.1,213,2019-02-08,ja,"[16, 28, 10752, 14]",False
+574241,Poms,Poms,5.0598,6.574,229,2019-05-09,en,"[35, 18]",False
+523077,Running with the Devil,Running with the Devil,5.0521,5.374,358,2019-08-29,en,"[80, 18, 53]",False
+520720,Kim Possible,Kim Possible,5.0443,5.488,284,2019-02-15,en,"[10751, 28, 12, 35, 10770]",False
+649401,Infidel,Infidel,5.0423,5.594,90,2019-11-08,en,"[28, 53]",False
+1741441,SKZ-family,SKZ-family,4.9886,0.0,0,2019-09-18,ko,"[10751, 35, 18]",False
+369560,Drunk Parents,Drunk Parents,5.0615,4.5,263,2019-02-08,en,[35],False
+302349,Iron Sky: The Coming Race,Iron Sky: The Coming Race,5.0383,5.188,479,2019-01-25,en,"[28, 35, 14, 878]",False
+565716,American Factory,American Factory,5.0333,7.169,536,2019-08-21,en,[99],False
+552865,10 Minutes Gone,10 Minutes Gone,5.0301,5.211,251,2019-09-30,en,"[80, 28, 53, 9648]",False
+530081,The Man Who Killed Hitler and Then the Bigfoot,The Man Who Killed Hitler and Then the Bigfoot,5.0301,5.475,493,2019-02-08,en,"[18, 12, 14, 878, 10752]",False
+514439,Breakthrough,Breakthrough,5.0253,7.652,1157,2019-04-10,en,[18],False
+465003,The Red Sea Diving Resort,The Red Sea Diving Resort,5.0164,6.808,878,2019-07-28,en,"[18, 53, 36]",False
+513302,Minuscule 2: Mandibles from Far Away,Minuscule 2 - Les Mandibules du bout du monde,5.0129,7.046,216,2019-01-30,fr,"[16, 12, 10751, 35]",False
+565743,The Vast of Night,The Vast of Night,4.9902,6.569,1243,2019-06-01,en,"[18, 9648, 878, 53]",False
+606117,A Cinderella Story: Christmas Wish,A Cinderella Story: Christmas Wish,4.3804,6.426,736,2019-10-15,en,"[10749, 10402, 35, 14]",False
+506528,Harriet,Harriet,4.9887,7.316,961,2019-11-01,en,"[18, 36]",False
+643261,Little Older Sister 3,어린 누나 3,4.9797,7.5,2,2019-05-17,ko,[],False
+583209,Marvel Rising: Heart of Iron,Marvel Rising: Heart of Iron,4.9761,6.389,81,2019-04-03,en,"[16, 10751, 878, 28]",False
+537140,Hope Gap,Hope Gap,4.9665,6.576,177,2019-10-03,en,[18],False
+401686,"Berlin, I Love You","Berlin, I Love You",4.9574,4.8,66,2019-12-04,en,[18],False
+480001,The Art of Self-Defense,The Art of Self-Defense,4.9235,6.584,866,2019-07-12,en,"[35, 53, 18, 9648]",False
+654299,Out of the Clear Blue Sky,Como caído del cielo,4.9224,8.277,393,2019-12-24,es,"[35, 18, 10402]",False
+504585,Little Joe,Little Joe,4.9045,5.743,334,2019-11-01,en,"[18, 878]",False
+538207,We Die Young,We Die Young,4.8867,6.8,362,2019-05-09,en,"[18, 28, 80, 53]",False
+509598,Mr. Jones,Mr. Jones,4.8791,6.697,488,2019-10-03,en,"[53, 18, 36]",False
+482981,Wild Rose,Wild Rose,4.871,6.761,372,2019-04-12,en,"[10402, 35, 18]",False
+530723,Bad Education,Bad Education,4.8422,6.743,799,2019-09-08,en,"[18, 80, 36]",False
+463684,Velvet Buzzsaw,Velvet Buzzsaw,4.8405,5.38,2042,2019-02-01,en,"[53, 9648, 27]",False
+589612,A Call to Spy,A Call to Spy,4.8331,6.752,218,2019-06-21,en,"[36, 80, 18]",False
+602307,LEGO DC Batman: Family Matters,LEGO DC Batman: Family Matters,4.8277,6.7,169,2019-07-21,en,"[16, 10751, 28, 35]",False
+611207,The Knight Before Christmas,The Knight Before Christmas,4.82,6.354,1182,2019-11-21,en,"[35, 10749]",False
+1607871,Shubha Love,शुभ Love,4.805,0.0,0,2019-03-29,ne,"[10749, 18]",False
+560066,Scooby-Doo! and the Curse of the 13th Ghost,Scooby-Doo! and the Curse of the 13th Ghost,4.8045,7.804,265,2019-02-05,en,"[35, 10751, 16, 12, 9648]",False
+471707,Corpus Christi,Boże Ciało,4.8007,7.625,629,2019-09-10,pl,[18],False
+553600,Promare,プロメア,4.7929,7.047,333,2019-05-24,ja,"[16, 28, 878]",False
+531503,Point Blank,Point Blank,4.783,5.977,588,2019-07-12,en,"[28, 53]",False
+560192,Grand Isle,Grand Isle,4.7775,5.362,349,2019-12-06,en,"[18, 53]",False
+605804,The Wretched,The Wretched,4.7765,6.041,718,2019-12-15,en,"[27, 9648, 53]",False
+378112,Salma's Big Wish,Día de Muertos,4.773,6.928,159,2019-10-24,es,"[16, 10751, 14]",False
+633604,Yummy,Yummy,4.7689,6.328,373,2019-12-13,nl,"[27, 35]",False
+520390,The Kindness of Strangers,The Kindness of Strangers,4.7679,6.36,129,2019-12-12,en,[18],False
+622977,The Last Vermeer,The Last Vermeer,4.7418,6.524,147,2019-09-11,en,"[18, 36]",False
+606154,The Tunnel,Tunnelen,4.7355,6.3,336,2019-12-25,no,"[53, 18]",False
+508101,Plus One,Plus One,4.7266,6.821,427,2019-06-14,en,"[35, 10749]",False
+502292,The Last Summer,The Last Summer,4.7266,6.0,1406,2019-05-03,en,"[10749, 35]",False
+291984,The Death & Life of John F. Donovan,The Death & Life of John F. Donovan,4.7242,6.9,729,2019-03-13,en,[18],False
+611291,Bring the Soul: The Movie,브링 더 소울: 더 무비,4.7236,8.3,463,2019-08-07,ko,"[10402, 99]",False
+537055,Wonder Woman: Bloodlines,Wonder Woman: Bloodlines,4.7221,6.851,531,2019-10-04,en,"[878, 16]",False
+650272,Beyond the Law,Beyond the Law,4.7156,5.212,104,2019-12-06,en,[28],False
+477428,The Painted Bird,Nabarvené ptáče,4.712,7.1,194,2019-09-12,cs,"[10752, 18, 27, 53]",False
+575222,Doraemon: Nobita's Chronicle of the Moon Exploration,映画ドラえもん のび太の月面探査記,4.7114,7.3,77,2019-03-01,ja,"[16, 12, 35, 878, 14, 10751]",False
+536396,Blackbird,Blackbird,4.6985,6.8,226,2019-09-06,en,[18],False
+491473,Gloria Bell,Gloria Bell,4.6972,5.95,352,2019-03-07,en,"[18, 10749]",False
+648572,Vic the Viking: The Magic Sword,Vic the Viking: The Magic Sword,4.6939,5.3,45,2019-12-18,en,"[16, 35, 12]",False
+575094,Abigail,Abigail,4.6671,6.16,269,2019-08-22,en,"[12, 14, 9648]",False
+411144,We Have Always Lived in the Castle,We Have Always Lived in the Castle,4.6664,5.5,343,2019-05-17,en,"[9648, 53]",False
+566451,Re:ZERO -Starting Life in Another World- The Frozen Bond,Re:ゼロから始める異世界生活 氷結の絆,4.6658,7.445,227,2019-11-08,ja,"[16, 18, 14]",False
+575452,The Traitor,Il traditore,4.6626,7.639,1446,2019-05-23,it,"[18, 80, 53]",False
+599845,The Immortal,L'Immortale,4.6577,6.636,509,2019-12-05,it,"[80, 18, 53]",False
+509932,The True Adventures of Wolfboy,The True Adventures of Wolfboy,4.6552,5.89,59,2019-12-08,en,[18],False
+651045,Noraebang: Hot Women 2,노래방: 화끈한 여자들 2,4.6499,0.0,0,2019-11-20,ko,"[18, 10749]",False
+500904,A Vigilante,A Vigilante,4.63,5.418,422,2019-03-29,en,"[53, 18]",False
+487083,Paradise Hills,Paradise Hills,4.6275,5.9,609,2019-08-29,en,"[14, 878, 53]",False
+572154,Rascal Does Not Dream of a Dreaming Girl,青春ブタ野郎はゆめみる少女の夢を見ない,4.6205,8.226,616,2019-06-15,ja,"[16, 10749, 18, 14]",False
+460321,Close,Close,4.6161,6.01,737,2019-02-22,en,"[28, 12, 53]",False
+517468,The Truth,La Vérité,4.6147,6.011,273,2019-10-10,fr,[18],False
+327331,The Dirt,The Dirt,4.6145,7.439,1361,2019-03-18,en,"[18, 10402, 35]",False
+634524,Badland,Badland,4.5735,6.362,134,2019-11-01,en,[37],False
+532067,KONOSUBA – God's blessing on this wonderful world! Legend of Crimson,映画 この素晴らしい世界に祝福を！紅伝説,4.5726,8.023,641,2019-08-30,ja,"[16, 35, 14]",False
+431075,Polaroid,Polaroid,4.567,6.03,1164,2019-01-10,en,"[27, 9648, 53]",False
+573699,White Snake,白蛇：缘起,4.5661,7.688,572,2019-01-11,zh,"[10749, 16, 14]",False
+526050,Little,Little,4.5603,6.827,764,2019-04-04,en,"[35, 14, 10749]",False
+519473,Nancy Drew and the Hidden Staircase,Nancy Drew and the Hidden Staircase,4.5387,6.349,263,2019-03-15,en,"[80, 10751, 9648]",False
+574883,An Affair to Die For,An Affair to Die For,4.528,5.786,145,2019-02-01,en,"[53, 27]",False
+586592,Come to Daddy,Come to Daddy,4.5241,5.942,602,2019-04-25,en,"[35, 27, 9648, 53]",False
+454467,Noelle,Noelle,4.5193,6.6,765,2019-11-12,en,"[10751, 35, 14]",False
+644479,Dedicated to my ex,Dedicada A Mi Ex,4.5168,8.3,514,2019-11-01,es,"[18, 35]",False
+458131,The Best of Enemies,The Best of Enemies,4.5146,7.407,501,2019-04-05,en,"[18, 36]",False
+588787,Ordinary Love,Ordinary Love,4.5135,6.825,163,2019-12-06,en,"[18, 10749]",False

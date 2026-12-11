@@ -198,7 +198,29 @@ def build_master(tmdb_df, numbers_df, rotten_df, threshold=DEFAULT_THRESHOLD) ->
 
     master = master.sort_values(["year", "title"]).reset_index(drop=True)
     master.insert(0, "master_id", master.index)
+
+    # these next lines are copied from clean_msater.ipynb
+
     return master
+
+
+def clean_master(master_df):
+    columns_to_drop = [
+        "master_id",
+        "title_normalized",
+        "score_tmdb_numbers",
+        "score_master_rotten",
+        "tmdb_tmdb_id",
+        "tmdb_title",
+        "tmdb_original_title",
+        "numbers_title",
+        "rotten_title",
+    ]
+    master_df.drop(columns=columns_to_drop, inplace=True)
+    # removing the tmdb_ , numbers_ and rotten_ prefixes from the column names
+    master_df.columns = master_df.columns.str.replace(r"^(tmdb_|numbers_|rotten_)", "", regex=True)
+
+    return master_df
 
 
 def all_candidate_pairs(df1, name1, df2, name2, threshold=DEFAULT_THRESHOLD) -> pd.DataFrame:

@@ -141,3 +141,39 @@ The project settings are in `config.toml`. `data_dir` is the folder of the data 
 be set with the `DATA_DIR` environment variable). `similarity_threshold` is the minimum
 similarity, in percent, between two titles to say that they are the same movie. With 100, the
 titles must be exactly the same once normalized (lowercase, no accents, no punctuation).
+
+## Movie Data Pipeline
+
+The movie data pipeline automates the collection, validation, cleaning, and integration of movie datasets from three sources: **TMDB, The Numbers, and Rotten Tomatoes**.
+
+It consists of six main stages:
+
+1. **Ingestion:** Loads existing CSV files (frozen mode) or retrieves fresh data through APIs and scraping (API mode).
+2. **Raw Validation:** Checks the structure and quality of the original datasets.
+3. **Data Cleaning:** Cleans and standardizes each dataset independently.
+4. **Cleaned Validation:** Ensures the cleaned datasets satisfy the expected constraints.
+5. **Data Integration:** Matches and combines the three datasets into a unified master database, followed by master validation.
+6. **Storage:** Saves the cleaned datasets in `data/processed/` and the final integrated dataset in `data/master/`.
+
+### Running the Pipeline
+
+Run offline using frozen datasets:
+
+```bash
+uv run python -m movies_pipeline.pipeline --source frozen
+```
+
+Retrieve fresh data:
+
+```bash
+uv run python -m movies_pipeline.pipeline --source api --limit 500
+```
+
+### Output Files
+
+- `data/processed/tmdb_cleaned.csv`
+- `data/processed/numbers_cleaned.csv`
+- `data/processed/rotten_cleaned.csv`
+- `data/master/merged_db.csv`
+
+The pipeline uses logging to monitor execution and returns the path to the final master database.
