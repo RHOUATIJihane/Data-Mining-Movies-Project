@@ -8,7 +8,6 @@ dependencies = [
     "matplotlib",
     "numpy",
     "pandas",
-    "pandera>=0.36.0",
     "python-dotenv",
     "rapidfuzz",
     "requests",

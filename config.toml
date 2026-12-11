@@ -1,0 +1,8 @@
+
+[paths]
+data_dir = "data"
+
+[matching]
+# Minimum similarity (in %) between two normalized titles to match two movies.
+# 100 means the normalized titles must be exactly the same.
+similarity_threshold = 100

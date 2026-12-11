@@ -23,7 +23,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 YEARS = list(range(2019, 2027))  # 2019 to 2026 included
-SOURCES = ( "numbers","tmdb", "rt")
+SOURCES = ("numbers", "tmdb", "rt")
 
 # TMDB
 TMDB_API_KEY = os.getenv("TMDB_API_KEY")
@@ -41,8 +41,15 @@ RT_BASE_URL = "https://www.rottentomatoes.com/m"
 # Tomatoes. Replace select_rt_titles() if your own cleaning rules differ.
 RT_MIN_VOTES = 100
 RT_COLUMNS = [
-    "Title", "Summary", "Director", "Producer", "Distributor", "Genre",
-    "Original Language", "Release Date(Streaming)", "Runtime",
+    "Title",
+    "Summary",
+    "Director",
+    "Producer",
+    "Distributor",
+    "Genre",
+    "Original Language",
+    "Release Date(Streaming)",
+    "Runtime",
 ]
 
 # Where the raw data is saved (by the last pipeline step)
@@ -65,20 +72,21 @@ FROZEN_FILES = {
 # Frozen data (used when there is no network)
 # ---------------------------------------------------------------------------
 
-def load_frozen(data_dir: Path, sources=SOURCES) -> tuple[pd.DataFrame, ...]:
-    """Read the frozen copy of the films. Works without internet.
 
-    Returns one DataFrame per source, in the order of `sources`
-    (default: tmdb, numbers, rt). Ask only for the sources you need, so a
-    missing file for another source does not matter.
-    """
-    frozen = Path(data_dir) / "data"/ "frozen"
-    print("forzen",frozen / FROZEN_FILES[sources[0]])
-    return tuple(pd.read_csv(frozen / FROZEN_FILES[source]) for source in sources)
+def load_frozen(data_dir: Path) -> tuple[pd.DataFrame, ...]:
+    """Load the three frozen film datasets: TMDB, The Numbers and Rotten Tomatoes."""
+
+    frozen = Path(data_dir) / "frozen"
+
+    return {
+        "tmdb": pd.read_csv(frozen / FROZEN_FILES["tmdb"]),
+        "numbers": pd.read_csv(frozen / FROZEN_FILES["numbers"]),
+        "rt": pd.read_csv(frozen / FROZEN_FILES["rt"]),
+    }
 
 
 def _frozen(source):
-    
+
     df = load_frozen(DATA_DIR, (source,))[0]
     print(f"[{source}] loaded {len(df)} films from {DATA_DIR / 'frozen'}")
     return df
@@ -87,6 +95,7 @@ def _frozen(source):
 # ---------------------------------------------------------------------------
 # TMDB
 # ---------------------------------------------------------------------------
+
 
 def get_tmdb_page(year, page):
     """Fetch one page of results for movies released in a given year."""
@@ -108,29 +117,31 @@ def scrape_tmdb_year(year, limit=None):
     first_page = get_tmdb_page(year, 1)
     total_pages = min(first_page["total_pages"], 500)
 
-    #print(f"\n=== Year {year}: {first_page['total_results']} movies found, {total_pages} pages to fetch ===")
+    # print(f"\n=== Year {year}: {first_page['total_results']} movies found, {total_pages} pages to fetch ===")
 
     rows = []
     for page in range(1, total_pages + 1):
         data = first_page if page == 1 else get_tmdb_page(year, page)
         for movie in data["results"]:
-            rows.append({
-                "tmdb_id": movie.get("id"),
-                "title": movie.get("title"),
-                "original_title": movie.get("original_title"),
-                "popularity": movie.get("popularity"),
-                "vote_average": movie.get("vote_average"),
-                "vote_count": movie.get("vote_count"),
-                "release_date": movie.get("release_date"),
-                "original_language": movie.get("original_language"),
-                "genre_ids": movie.get("genre_ids"),
-                "adult": movie.get("adult"),
-            })
+            rows.append(
+                {
+                    "tmdb_id": movie.get("id"),
+                    "title": movie.get("title"),
+                    "original_title": movie.get("original_title"),
+                    "popularity": movie.get("popularity"),
+                    "vote_average": movie.get("vote_average"),
+                    "vote_count": movie.get("vote_count"),
+                    "release_date": movie.get("release_date"),
+                    "original_language": movie.get("original_language"),
+                    "genre_ids": movie.get("genre_ids"),
+                    "adult": movie.get("adult"),
+                }
+            )
 
         if page % 50 == 0:
             print(f"  Page {page}/{total_pages} done...")
         if limit is not None and len(rows) >= limit:
-            #print(f"  Limit of {limit} reached, stopping")
+            # print(f"  Limit of {limit} reached, stopping")
             break
         time.sleep(0.05)
 
@@ -159,6 +170,7 @@ def ingest_tmdb(limit=None):
 # The Numbers
 # ---------------------------------------------------------------------------
 
+
 def get_title_from_movie_page(movie_url):
     """Return the full title shown on a movie page (list titles can be cut off)."""
     try:
@@ -177,7 +189,9 @@ def get_title_from_movie_page(movie_url):
 
 def scrape_numbers_year(year, limit=None):
     """Return the worldwide box office rows for one year (at most `limit`)."""
-    url = f"{NUMBERS_BASE_URL}/box-office-records/worldwide/all-movies/cumulative/released-in-{year}"
+    url = (
+        f"{NUMBERS_BASE_URL}/box-office-records/worldwide/all-movies/cumulative/released-in-{year}"
+    )
     response = requests.get(url, headers=NUMBERS_HEADERS, timeout=15)
 
     print("scraping number ....")
@@ -197,22 +211,22 @@ def scrape_numbers_year(year, limit=None):
             continue
 
         link = cells[1].find("a")
-        movies.append({
-            "rank": cells[0].get_text(strip=True),
-            "title": cells[1].get_text(strip=True),
-            "worldwide_box_office": cells[2].get_text(strip=True),
-            "domestic_box_office": cells[3].get_text(strip=True),
-            "international_box_office": cells[4].get_text(strip=True),
-            "domestic_share": cells[5].get_text(strip=True),
-            "url": urljoin(NUMBERS_BASE_URL, link["href"]) if link else None,
-        })
+        movies.append(
+            {
+                "rank": cells[0].get_text(strip=True),
+                "title": cells[1].get_text(strip=True),
+                "worldwide_box_office": cells[2].get_text(strip=True),
+                "domestic_box_office": cells[3].get_text(strip=True),
+                "international_box_office": cells[4].get_text(strip=True),
+                "domestic_share": cells[5].get_text(strip=True),
+                "url": urljoin(NUMBERS_BASE_URL, link["href"]) if link else None,
+            }
+        )
 
     movies = movies[:limit]
-    
 
     # Visit each movie page to get the full title
     for i, movie in enumerate(movies, start=1):
-        
         movie["title_url"] = get_title_from_movie_page(movie["url"]) if movie["url"] else None
         movie["release_year"] = year
         time.sleep(1.5)
@@ -228,7 +242,7 @@ def ingest_numbers(limit=None):
         remaining = None if limit is None else limit - len(all_movies)
         if remaining is not None and remaining <= 0:
             break
-        
+
         all_movies.extend(scrape_numbers_year(year, remaining))
     return pd.DataFrame(all_movies)
 
@@ -237,11 +251,12 @@ def ingest_numbers(limit=None):
 # Rotten Tomatoes
 # ---------------------------------------------------------------------------
 
+
 def normalize_string(text):
     """Turn a movie title into a Rotten Tomatoes URL slug."""
     text = str(text).lower()
     text = re.sub(r"[^a-z0-9\s]", "", text)  # remove symbols
-    return re.sub(r"\s+", "_", text)         # spaces -> _
+    return re.sub(r"\s+", "_", text)  # spaces -> _
 
 
 def get_text(soup, tag, attrs):
@@ -253,11 +268,13 @@ def get_text(soup, tag, attrs):
 def scrape_rt_movie(slug):
     """Scrape the details of one Rotten Tomatoes movie page."""
     response = requests.get(f"{RT_BASE_URL}/{slug}")
-    
+
     soup = BeautifulSoup(response.text, "html.parser")
-    
+
     details = {
-        "Title": get_text(soup, "rt-text", {"slot": "title", "size": "1.25,1.75", "context": "heading"}),
+        "Title": get_text(
+            soup, "rt-text", {"slot": "title", "size": "1.25,1.75", "context": "heading"}
+        ),
         "Summary": get_text(soup, "rt-text", {"data-qa": "synopsis-value"}),
         "Critics score": get_text(soup, "rt-text", {"slot": "critics-score"}),
         "Critics reviews": get_text(soup, "rt-link", {"slot": "critics-reviews"}),
@@ -289,8 +306,8 @@ def ingest_rotten_tomatoes(tmdb, limit=None):
     rows, found = [], 0
     for i, title in enumerate(titles, start=1):
         slug = normalize_string(title)
-       
-        #print(f"[{i}/{len(titles)}] {slug}")
+
+        # print(f"[{i}/{len(titles)}] {slug}")
 
         try:
             details = scrape_rt_movie(slug)
@@ -304,7 +321,7 @@ def ingest_rotten_tomatoes(tmdb, limit=None):
         if details["Title"]:
             found += 1
             if limit is not None and found >= limit:
-                #print(f"Limit of {limit} films reached, stopping")
+                # print(f"Limit of {limit} films reached, stopping")
                 break
 
     df = pd.DataFrame(rows)
@@ -317,11 +334,11 @@ def ingest_rotten_tomatoes(tmdb, limit=None):
 # Stage entry point
 # ---------------------------------------------------------------------------
 
+
 def _run(source, frozen, scrape):
     if frozen:
         return _frozen(source)
     try:
-       
         return scrape()
     except requests.ConnectionError:
         # The error text is not printed: it can contain the API key
@@ -340,15 +357,14 @@ def ingest(sources=SOURCES, frozen=False, limits=None):
         raise ValueError("'rt' needs 'tmdb': the films to look up come from the TMDB data")
 
     data = {}
-    
+
     if "tmdb" in sources:
-        
         data["tmdb"] = _run("tmdb", frozen, lambda: ingest_tmdb(limits.get("tmdb")))
     if "numbers" in sources:
         data["numbers"] = _run("numbers", frozen, lambda: ingest_numbers(limits.get("numbers")))
     if "rt" in sources:
-        data["rt"] = _run("rt", frozen, lambda: ingest_rotten_tomatoes(data["tmdb"], limits.get("rt")))
+        data["rt"] = _run(
+            "rt", frozen, lambda: ingest_rotten_tomatoes(data["tmdb"], limits.get("rt"))
+        )
     print("ingestion finished successfully")
     return data
-
-
