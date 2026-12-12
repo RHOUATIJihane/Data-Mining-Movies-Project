@@ -36,7 +36,7 @@ NUMBERS_COLUMNS = [
     "url",
 ]
 
-ROTTEN_REQUIRED_COLUMNS = ["Release Date (Theaters)", "Critics score", "Audience score"]
+ROTTEN_REQUIRED_COLUMNS = ["Title", "Release Date (Theaters)", "Critics score", "Audience score"]
 ROTTEN_KEPT_COLUMNS = [
     "Title",
     "Audience score",

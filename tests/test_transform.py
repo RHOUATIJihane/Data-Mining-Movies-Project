@@ -113,3 +113,13 @@ def test_cleaning_does_not_modify_its_input(function):
     before = raw.copy()
     function(raw)
     pd.testing.assert_frame_equal(raw, before)
+
+
+def test_clean_rotten_tomatoes_drops_movies_without_title():
+    raw = raw_rotten(
+        [
+            ("Film A", "Mar 28, 2025, Wide", "10 Verified Ratings", "2h"),
+            (None, "Mar 28, 2025, Wide", "10 Verified Ratings", "2h"),
+        ]
+    )
+    assert clean_rotten_tomatoes(raw)["title"].tolist() == ["Film A"]
