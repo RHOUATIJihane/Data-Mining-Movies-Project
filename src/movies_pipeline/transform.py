@@ -90,7 +90,7 @@ def clean_tmdb(raw: pd.DataFrame) -> pd.DataFrame:
     df["release_year"] = df["release_date"].dt.year
 
     df["title_norm"] = df["title"].map(normalize_title)
-    df = df.sort_values(["vote_count", "popularity"], ascending=True)
+    df = df.sort_values(["vote_count", "popularity"], ascending=False)
     is_comparable = df["title_norm"] != ""
     is_copy = df.duplicated(subset=["title_norm", "release_year"], keep="first")
     df = df[~(is_comparable & is_copy)].sort_index().drop(columns="title_norm")
