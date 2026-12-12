@@ -9,13 +9,15 @@ import logging
 from pathlib import Path
 
 from movies_pipeline import ingest, matching, transform, validate
+from movies_pipeline.config import load_config
 
 # ============================================================
 # CONFIGURATION
 # ============================================================
 
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
-DATA_DIR = PROJECT_ROOT / "data"
+config = load_config()
+
+DATA_DIR = config.data_dir
 PROCESSED_DIR = DATA_DIR / "processed"
 MASTER_DB_OUTPUT = DATA_DIR / "master"
 

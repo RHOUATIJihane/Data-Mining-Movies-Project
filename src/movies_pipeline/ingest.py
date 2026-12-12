@@ -87,7 +87,7 @@ def load_frozen(data_dir: Path) -> tuple[pd.DataFrame, ...]:
 
 def _frozen(source):
 
-    df = load_frozen(DATA_DIR, (source,))[0]
+    df = load_frozen(DATA_DIR)
     print(f"[{source}] loaded {len(df)} films from {DATA_DIR / 'frozen'}")
     return df
 
@@ -267,7 +267,7 @@ def get_text(soup, tag, attrs):
 
 def scrape_rt_movie(slug):
     """Scrape the details of one Rotten Tomatoes movie page."""
-    response = requests.get(f"{RT_BASE_URL}/{slug}")
+    response = requests.get(f"{RT_BASE_URL}/{slug}", timeout=15)
 
     soup = BeautifulSoup(response.text, "html.parser")
 
