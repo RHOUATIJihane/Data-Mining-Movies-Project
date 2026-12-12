@@ -1,5 +1,7 @@
 # Movie Data Integration and Exploratory Analysis
 
+![tests](https://github.com/RHOUATIJihane/Data-Mining-Movies-Project/actions/workflows/tests.yml/badge.svg)
+
 ## Overview
 
 This project focuses on collecting, cleaning, integrating, and analyzing movie data from three different sources:
