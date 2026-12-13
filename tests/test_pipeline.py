@@ -58,3 +58,17 @@ def test_pipeline_is_idempotent(tmp_path):
 
     # Check that each movie appears only once.
     assert not second.duplicated(subset=["title", "year"]).any()
+
+
+def test_merge_raw_keeps_the_fresh_row_and_adds_new_ones():
+    old = pd.DataFrame({"tmdb_id": [1, 2], "vote_count": [10, 20], "genre_ids": ["[1]", "[2]"]})
+    fresh = pd.DataFrame({"tmdb_id": [2, 3], "vote_count": [99, 5], "genre_ids": [[2], [3]]})
+    merged = pipeline.merge_raw(old, fresh, key="tmdb_id")
+    assert merged["tmdb_id"].tolist() == [1, 2, 3]
+    assert merged.loc[1, "vote_count"] == 99
+    assert merged.loc[2, "genre_ids"] == "[3]"
+
+
+def test_merge_raw_without_fresh_rows_changes_nothing():
+    old = pd.DataFrame({"tmdb_id": [1], "vote_count": [10], "genre_ids": ["[1]"]})
+    assert pipeline.merge_raw(old, pd.DataFrame(), key="tmdb_id") is old

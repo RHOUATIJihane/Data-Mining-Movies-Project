@@ -16,6 +16,8 @@ import requests
 from bs4 import BeautifulSoup
 from dotenv import load_dotenv
 
+from movies_pipeline.config import load_config  # CHANGED
+
 # ---------------------------------------------------------------------------
 # Configuration
 # ---------------------------------------------------------------------------
@@ -60,7 +62,7 @@ RAW_FILES = {
 }
 
 # The frozen copy lives in DATA_DIR / "frozen"
-DATA_DIR = Path(".")
+DATA_DIR = load_config().data_dir  # CHANGED (was Path("."), which is not the data folder)
 FROZEN_FILES = {
     "tmdb": "tmdb.csv",
     "numbers": "numbers.csv",
@@ -73,7 +75,7 @@ FROZEN_FILES = {
 # ---------------------------------------------------------------------------
 
 
-def load_frozen(data_dir: Path) -> tuple[pd.DataFrame, ...]:
+def load_frozen(data_dir: Path) -> dict[str, pd.DataFrame]:  # CHANGED (type hint)
     """Load the three frozen film datasets: TMDB, The Numbers and Rotten Tomatoes."""
 
     frozen = Path(data_dir) / "frozen"
@@ -87,7 +89,7 @@ def load_frozen(data_dir: Path) -> tuple[pd.DataFrame, ...]:
 
 def _frozen(source):
 
-    df = load_frozen(DATA_DIR)
+    df = load_frozen(DATA_DIR)[source]  # CHANGED (load_frozen returns a dict)
     print(f"[{source}] loaded {len(df)} films from {DATA_DIR / 'frozen'}")
     return df
 
@@ -106,7 +108,11 @@ def get_tmdb_page(year, page):
         "page": page,
     }
     response = requests.get(f"{TMDB_BASE_URL}/discover/movie", params=params, timeout=30)
-    response.raise_for_status()
+    try:  # CHANGED
+        response.raise_for_status()
+    except requests.HTTPError:
+        # The original message contains the API key (it is in the address): do not show it.
+        raise RuntimeError(f"TMDB answered with HTTP {response.status_code}") from None
     return response.json()
 
 
@@ -149,12 +155,12 @@ def scrape_tmdb_year(year, limit=None):
 
 
 def ingest_tmdb(limit=None):
-    """`limit` is the total number of movies to gather over all years."""
+    """`limit` is the total number of movies to gather, starting with the most recent year."""
     if not TMDB_API_KEY:
         raise RuntimeError("TMDB_API_KEY is missing. Add it to your .env file.")
     print("scraping tmdb ....")
     frames, total = [], 0
-    for year in YEARS:
+    for year in reversed(YEARS):  # CHANGED (2026 first, so the limit applies to recent movies)
         remaining = None if limit is None else limit - total
         if remaining is not None and remaining <= 0:
             break
