@@ -51,16 +51,13 @@ def seasonal_index(
     """
     df = films[films["in_numbers"]]
     df = df.dropna(subset=["worldwide_box_office", "release_date_theaters_month"])
-    df = df[
-        (df["worldwide_box_office"] > 0)                      # <- this line was missing
-        & df["release_date_theaters_month"].between(1, 12)
-    ]
+    df = df[(df["worldwide_box_office"] > 0) & df["release_date_theaters_month"].between(1, 12)]
     df = df.groupby("year").filter(lambda g: len(g) >= min_films_per_year)
     year_median = df.groupby("year")["worldwide_box_office"].transform("median")
     df = df.assign(box_office_index=df["worldwide_box_office"] / year_median)
-    return df[
-        ["title", "year", "release_date_theaters_month", "box_office_index"]
-    ].reset_index(drop=True)
+    return df[["title", "year", "release_date_theaters_month", "box_office_index"]].reset_index(
+        drop=True
+    )
 
 
 def index_by_month(indexed: pd.DataFrame) -> pd.DataFrame:
