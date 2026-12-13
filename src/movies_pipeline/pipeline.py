@@ -1,12 +1,19 @@
 """Run the complete movie data pipeline.
+
 Examples:
     uv run python -m movies_pipeline.pipeline --source frozen
     uv run python -m movies_pipeline.pipeline --source api --limit 500
+    uv run python -m movies_pipeline.pipeline --source refresh --limit 500
 """
 
 import argparse
 import logging
+import sys
 from pathlib import Path
+
+import pandas as pd
+import pandera.errors
+import requests
 
 from movies_pipeline import ingest, matching, transform, validate
 from movies_pipeline.config import load_config
@@ -18,8 +25,6 @@ from movies_pipeline.config import load_config
 config = load_config()
 
 DATA_DIR = config.data_dir
-PROCESSED_DIR = DATA_DIR / "processed"
-MASTER_DB_OUTPUT = DATA_DIR / "master"
 
 # Raw data validators
 RAW_VALIDATORS = {
@@ -55,19 +60,32 @@ OUTPUT_FILES = {
 # PIPELINE
 # ============================================================
 logger = logging.getLogger(__name__)
-logging.basicConfig(
-    level=logging.INFO,
-    format="%(asctime)s | %(levelname)s | %(message)s",
-    datefmt="%Y-%m-%d %H:%M:%S",
-)
+
+
+def merge_raw(existing: pd.DataFrame, fresh: pd.DataFrame, key: str) -> pd.DataFrame:
+    """Add the fresh rows to the existing ones. When a row is in both, keep the fresh one."""
+    if fresh.empty:
+        return existing
+    fresh = fresh.copy()
+    # The frozen CSV stores the genres as text, so the fresh rows must look the same.
+    fresh["genre_ids"] = fresh["genre_ids"].astype(str)
+    merged = pd.concat([existing, fresh], ignore_index=True)
+    merged = merged.drop_duplicates(subset=key, keep="last")
+    return merged.sort_values(key).reset_index(drop=True)
 
 
 def run(
     source: str = "frozen",
     data_dir: Path = DATA_DIR,
     limit: int = 500,
-) -> None:
-    """Ingest, validate, clean,validate, and save the movie datasets."""
+) -> Path:
+    """Ingest, validate, clean, validate, merge, and save the movie datasets.
+
+    Returns the path of the master table.
+    """
+    data_dir = Path(data_dir)
+    processed_dir = data_dir / "processed"
+    master_dir = data_dir / "master"
 
     logger.info("Starting movie pipeline with source: %s", source)
 
@@ -86,6 +104,18 @@ def run(
             frozen=False,
             limits=limits,
         )
+
+    elif source == "refresh":
+        # The frozen copy of the three sources, with TMDB brought up to date by its API.
+        # The Numbers and Rotten Tomatoes are scraped sites: they stay frozen.
+        raw_data = ingest.load_frozen(data_dir)
+        try:
+            fresh = ingest.ingest_tmdb(limit)
+        except requests.ConnectionError:
+            # The original message contains the API key, so it is not shown.
+            raise RuntimeError("No network connection: TMDB could not be refreshed.") from None
+        raw_data["tmdb"] = merge_raw(raw_data["tmdb"], fresh, key="tmdb_id")
+        logger.info("TMDB refreshed with %d fresh rows", len(fresh))
 
     else:
         raise ValueError(f"Unknown source: {source}")
@@ -144,20 +174,26 @@ def run(
 
     logger.info("Step 5: Merge Datasets into master and validate it ")
     merged_data = matching.clean_master(
-        matching.build_master(cleaned_data["tmdb"], cleaned_data["numbers"], cleaned_data["rt"])
+        matching.build_master(
+            cleaned_data["tmdb"],
+            cleaned_data["numbers"],
+            cleaned_data["rt"],
+            threshold=config.similarity_threshold,
+        )
     )
 
     merged_data = validate.validate_master(merged_data)
+
     # --------------------------------------------------------
-    # 6. SAVE PROCESSED DATA
+    # 6. SAVE (only when everything is valid)
     # --------------------------------------------------------
 
     logger.info("Step 6: Saving cleaned datasets")
 
-    PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
+    processed_dir.mkdir(parents=True, exist_ok=True)
 
     for name, df in cleaned_data.items():
-        output_path = PROCESSED_DIR / OUTPUT_FILES[name]
+        output_path = processed_dir / OUTPUT_FILES[name]
 
         df.to_csv(output_path, index=False)
 
@@ -167,12 +203,13 @@ def run(
             len(df),
             output_path,
         )
-    MASTER_DB_OUTPUT.mkdir(parents=True, exist_ok=True)
 
-    merged_data.to_csv(MASTER_DB_OUTPUT / "merged_db.csv", index=False)
-    logger.info("Saved MASTER DB INTO matser")
+    master_dir.mkdir(parents=True, exist_ok=True)
+    master_path = master_dir / "merged_db.csv"
+    merged_data.to_csv(master_path, index=False)
+    logger.info("Saved master table: %d rows -> %s", len(merged_data), master_path)
     logger.info("Movie pipeline completed successfully.")
-    return MASTER_DB_OUTPUT / "merged_db.csv"
+    return master_path
 
 
 # ============================================================
@@ -186,9 +223,9 @@ def main() -> None:
 
     parser.add_argument(
         "--source",
-        choices=["frozen", "api"],
+        choices=["frozen", "api", "refresh"],
         default="frozen",
-        help="Data source: frozen CSV files or API/scraping.",
+        help="frozen: CSV files. api: scrape the three sites. refresh: frozen copy + fresh TMDB.",
     )
 
     parser.add_argument(
@@ -200,10 +237,16 @@ def main() -> None:
 
     args = parser.parse_args()
 
-    run(
-        source=args.source,
-        limit=args.limit,
+    logging.basicConfig(
+        level=logging.INFO,
+        format="%(asctime)s | %(levelname)s | %(message)s",
+        datefmt="%Y-%m-%d %H:%M:%S",
     )
+    try:
+        run(source=args.source, limit=args.limit)
+    except (pandera.errors.SchemaError, pandera.errors.SchemaErrors) as error:
+        logger.error("Validation failed, nothing was saved:\n%s", error)
+        sys.exit(1)
 
 
 if __name__ == "__main__":

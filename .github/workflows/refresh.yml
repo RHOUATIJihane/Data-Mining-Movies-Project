@@ -1,4 +1,4 @@
-name: refresh data
+                                                                  name: refresh data
 
 on:
   schedule:
@@ -20,8 +20,10 @@ jobs:
         uses: astral-sh/setup-uv@v10.4.2
       - name: Install Python and the project, exactly as locked
         run: uv sync --locked
-      - name: Rebuild the master table from the frozen copy
-        run: uv run python -m movies_pipeline.pipeline --source frozen
+      - name: Refresh TMDB from its API and rebuild the master table
+        run: uv run python -m movies_pipeline.pipeline --source refresh --limit 500
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
       - name: Commit the refreshed table, if it changed
         run: |
           git config user.name "github-actions[bot]"
