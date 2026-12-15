@@ -15,8 +15,8 @@ ROOT = Path(__file__).resolve().parents[1]
 # Adding src/ to the search path makes the import below work in both cases.
 sys.path.insert(0, str(ROOT / "src"))
 
-from movies_pipeline import kpis  # noqa: E402
-from movies_pipeline.monitoring import MAX_AGE_DAYS, freshness  # noqa: E402
+from movies_pipeline import kpis
+from movies_pipeline.monitoring import MAX_AGE_DAYS, freshness
 
 TEAL, AMBER = "#0E7C86", "#F2A33A"  # the two colours of the charts
 MASTER = ROOT / "data" / "master" / "merged_db.csv"
