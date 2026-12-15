@@ -217,3 +217,14 @@ Two GitHub Actions workflows run the project:
 - **refresh data** runs every day at 05:17 UTC, and can also be started by hand from the Actions tab (button "Run workflow"). It loads the frozen copy of the three sources, fetches the latest 500 movies from the TMDB API, adds them to the frozen TMDB data (a fresh row replaces an older one), rebuilds and validates the master table, and commits `data/master/merged_db.csv` if it changed. The commit is made by `github-actions[bot]`. If nothing changed, the log says "No new data." and nothing is committed.
 
 The results are visible in the **Actions** tab of the repository. The TMDB key is stored as the repository secret `TMDB_API_KEY` and is never written in a file (see **API keys**). The Numbers and Rotten Tomatoes are scraped sites: scraping them is slow and depends on their rules, so they are not refreshed automatically and stay a frozen copy.
+
+## Application
+
+A Streamlit application shows the film indicators (international share of the box office, critic-audience gap, effect of the release month), a film explorer and the quality of the data. It reads `data/master/merged_db.csv`, which the scheduled workflow refreshes. To start it:
+
+```bash
+uv sync
+uv run streamlit run app/streamlit_app.py
+```
+
+Then open http://localhost:8501. The banner at the top turns red when the most recent film of the table is more than 30 days old.
