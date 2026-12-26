@@ -22,8 +22,9 @@ logger = logging.getLogger("movies_pipeline")
 REPORTS_DIR = PROJECT_ROOT / "reports"
 REFERENCE_DIR = load_config().data_dir / "reference"
 
-MAX_AGE_DAYS = 30            # newest released film
-MAX_AGE_HOURS = 72           # last real scrape
+
+MAX_AGE_DAYS = 30  # newest released film
+MAX_AGE_HOURS = 72  # last real scrape
 MAX_ROW_DROP = 0.20
 MAX_MISSING_INCREASE = 0.15
 DRIFT_METHOD = "wasserstein"
@@ -38,12 +39,14 @@ MONITORED_COLUMNS = {
     "rt": ["Critics score", "Audience score"],
 }
 
+
 def load(path: Path) -> pd.DataFrame:
     """Read a CSV; return an empty table if it is missing or empty."""
     try:
         return pd.read_csv(path)
     except (FileNotFoundError, pd.errors.EmptyDataError):
         return pd.DataFrame()
+
 
 def freshness(films: pd.DataFrame, now: datetime | None = None) -> dict:
     """Age, in days, of the most recent film already released.
@@ -76,6 +79,7 @@ def scrape_freshness(data: pd.DataFrame, now: datetime | None = None) -> dict:
 
 def completeness(current: pd.DataFrame, reference: pd.DataFrame, columns: list[str]) -> dict:
     """Compare row count and empty fields with the reference run."""
+
     def share(df, column):
         return float(df[column].isna().mean()) if column in df and len(df) else 1.0
 
@@ -96,18 +100,20 @@ def split_reference_current(source: str) -> tuple[pd.DataFrame, pd.DataFrame]:
     """Reference = last run that passed. Current = this run."""
     return load(REFERENCE_DIR / f"{source}.csv"), load(PROJECT_ROOT / RAW_FILES[source])
 
+
 def drift_report(reference, current, columns: list[str], html_path: Path) -> dict:
     def numeric(df):
-        return df.reindex(columns=columns).apply(lambda s: pd.to_numeric(
-            s.astype(str).str.replace(r"[$,%]", "", regex=True), errors="coerce"))
+        return df.reindex(columns=columns).apply(
+            lambda s: pd.to_numeric(
+                s.astype(str).str.replace(r"[$,%]", "", regex=True), errors="coerce"
+            )
+        )
 
     reference, current = numeric(reference), numeric(current)
     usable = [c for c in columns if reference[c].notna().any() and current[c].notna().any()]
     if not usable:
         return {}
-    report = Report(
-        [DataDriftPreset(columns=usable, method=DRIFT_METHOD), DataSummaryPreset()]
-    )
+    report = Report([DataDriftPreset(columns=usable, method=DRIFT_METHOD), DataSummaryPreset()])
     snapshot = report.run(current[usable], reference[usable])
     snapshot.save_html(str(html_path))
 
@@ -143,9 +149,7 @@ def run(reports_dir: Path = REPORTS_DIR, now: datetime | None = None) -> dict:
 
     tmdb = load(Path(RAW_FILES["tmdb"])).reindex(columns=["release_date"])
     summary["films"] = freshness(tmdb, now)
-    (reports_dir / "monitoring.json").write_text(
-        json.dumps(summary, indent=2), encoding="utf-8"
-    )
+    (reports_dir / "monitoring.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
     return summary
 
 
