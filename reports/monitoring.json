@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-12-26T14:51:50+00:00",
+  "sources": {
+    "tmdb": {
+      "freshness": {
+        "age_hours": null,
+        "ok": false
+      },
+      "completeness": {
+        "rows": 80000,
+        "problems": [],
+        "ok": true
+      }
+    },
+    "numbers": {
+      "freshness": {
+        "age_hours": null,
+        "ok": false
+      },
+      "completeness": {
+        "rows": 800,
+        "problems": [],
+        "ok": true
+      }
+    },
+    "rt": {
+      "freshness": {
+        "age_hours": null,
+        "ok": false
+      },
+      "completeness": {
+        "rows": 79130,
+        "problems": [],
+        "ok": true
+      }
+    }
+  },
+  "drift": {},
+  "films": {
+    "last_release_date": "2026-12-26",
+    "age_days": 0,
+    "ok": true
+  }
+}

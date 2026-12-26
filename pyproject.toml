@@ -7,7 +7,7 @@ dependencies = [
     "beautifulsoup4",
     "matplotlib",
     "numpy",
-    "pandas",
+    "pandas>=2.2,<3",
     "pandera>=0.36.0",
     "python-dotenv",
     "rapidfuzz",
